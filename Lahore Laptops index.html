@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="coral">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07080B">
+<title>Lahore Laptop — Used Laptops, Hall Road, Lahore</title>
+<meta name="description" content="Used &amp; wholesale laptops in Lahore (HP, Dell, Lenovo, Chromebook) with repair, exchange and OS setup. Shop No 35, 2nd Floor, Rafi Plaza, Hall Road, Garhi Shahu, Lahore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   OBSIDIAN GLASS FLAGSHIP — sirf visual styling. HTML / JS / IDs / classes wohi hain.
+   Palette: obsidian black + champagne gold. Har theme (coral/blue/emerald/dark) isi dark base par chalti hai,
+   sirf accent rang badalta hai (--ac / --ac2 / --acr).
+   ========================================================================== */
+/* ===== 5 LUXURY THEMES: 1 coral = Obsidian Gold | 2 blue = Royal Sapphire | 3 emerald = Emerald Royale | 4 dark = Midnight | 5 rose = Pink Luxury ===== */
+:root,[data-theme=coral]{--fh:'Plus Jakarta Sans',Inter,sans-serif;--fb:Inter,system-ui,sans-serif;--bg:#07080B;--sf:rgba(255,255,255,.04);--so:#121419;--tx:#F5F2EA;--mu:#9B968A;--old:#8A8578;--ac:#D9B44A;--ac2:#F3DA8C;--acr:217,180,74;--gr:var(--acr);--hl:#FFF0B8;--on:#1B1405;--hd:#15171C;--bd:rgba(255,255,255,.10);--sh:0 12px 32px rgba(0,0,0,.55);--s1:#272930;--s2:#17191D;--s3:#1C1E23;--h1:28,30,36;--h2:13,14,18;--pa:#171A1F;--pb:#0E1013;--cdt:#24262C;--cdb:#121418;--vs:#4B4E58;--vm:#1E2026;--ve:#14161A;--sh1:#1A1C22;--sh2:#101216;--menu:#15171C;color-scheme:dark}
+/* Theme 2: Royal Sapphire — deep midnight navy + platinum */
+[data-theme=blue]{--bg:#040813;--so:#0B1224;--tx:#EEF2FA;--mu:#8D99B2;--old:#78839B;--ac:#C9D4EA;--ac2:#F2F6FD;--acr:201,212,234;--gr:62,112,255;--hl:#FFFFFF;--on:#0A1226;--hd:#0F1830;--s1:#1C2947;--s2:#0F172C;--s3:#142039;--h1:26,38,68;--h2:8,13,28;--pa:#121C35;--pb:#080D1B;--cdt:#1C2947;--cdb:#0B1224;--vs:#3A4F80;--vm:#16223F;--ve:#0B1226;--sh1:#16223F;--sh2:#0A1020;--menu:#0E1730}
+/* Theme 3: Emerald Royale — deep forest green + champagne */
+[data-theme=emerald]{--bg:#030A07;--so:#0A1510;--tx:#EFF4EE;--mu:#8CA096;--old:#7A8C82;--ac:#D8C28E;--ac2:#F6EACB;--acr:216,194,142;--gr:24,160,104;--hl:#FFF7DE;--on:#17120A;--hd:#0C1A13;--s1:#173126;--s2:#0B1711;--s3:#10201A;--h1:22,46,35;--h2:6,15,11;--pa:#0F1F17;--pb:#07110C;--cdt:#1A3427;--cdb:#0A1510;--vs:#2F5642;--vm:#14291E;--ve:#09140E;--sh1:#12261B;--sh2:#08120D;--menu:#0B1710}
+/* Theme 4: Midnight Dark — unchanged (obsidian + cyan) */
+[data-theme=dark]{--ac:#22D3EE;--ac2:#818CF8;--acr:34,211,238;--on:#04131A}
+/* Theme 5: Pink Luxury — dark rose velvet / plum + rose-gold */
+[data-theme=rose]{--bg:#0C0509;--so:#1A0E15;--tx:#FBEFF0;--mu:#B99DA6;--old:#9A818A;--ac:#E8B4A6;--ac2:#FADFD5;--acr:232,180,166;--gr:178,70,112;--hl:#FFEDE6;--on:#2B1016;--hd:#1B0E16;--s1:#331D29;--s2:#1B0E17;--s3:#25131E;--h1:54,29,44;--h2:19,9,15;--pa:#221320;--pb:#12080E;--cdt:#351F2D;--cdb:#170B12;--vs:#6A3E55;--vm:#2D1824;--ve:#1A0D14;--sh1:#2B1824;--sh2:#150A11;--menu:#1D0F18}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font:14px/1.45 var(--fb);background:var(--bg);color:var(--tx);padding-bottom:calc(28px + env(safe-area-inset-bottom,0px));-webkit-font-smoothing:antialiased}
+/* Ambient glow: ek hi fixed layer (scroll par repaint nahi hota) */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;transform:translateZ(0);
+  background:radial-gradient(72% 40% at 50% -4%,rgba(var(--gr),.24),transparent 70%),radial-gradient(48% 32% at 106% 50%,rgba(var(--gr),.11),transparent 72%),radial-gradient(48% 32% at -8% 88%,rgba(var(--gr),.10),transparent 72%)}
+/* header ke upar ka gap: content peechay se nazar na aaye jab header floating rahe */
+body::after{content:"";position:fixed;top:0;left:0;right:0;height:calc(10px + env(safe-area-inset-top,0px));background:linear-gradient(180deg,var(--bg) 55%,transparent);z-index:39;pointer-events:none}
+h2,h3,.pr,.logo b{font-family:var(--fh)}
+button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
+button,a{-webkit-appearance:none;appearance:none;-webkit-touch-callout:none}
+a{text-decoration:none}
+button::-moz-focus-inner{border:0;padding:0}
+button:focus:not(:focus-visible),a:focus:not(:focus-visible){outline:0}
+/* keyboard focus par sirf soft ring (mouse/touch par koi line nahi) */
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid rgba(var(--acr),.9);outline-offset:3px}
+.w{max-width:1100px;margin:0 auto;padding:0 12px}
+
+/* ---------- header (glass panel) ---------- */
+header{position:sticky;top:calc(8px + env(safe-area-inset-top,0px));z-index:40;margin:8px 8px 0;background:linear-gradient(135deg,rgba(255,255,255,.11),rgba(255,255,255,.02) 36%,rgba(255,255,255,.05) 70%,rgba(var(--acr),.07)),linear-gradient(180deg,rgba(var(--h1),.95),rgba(var(--h2),.94));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding:12px 0 13px;border-radius:26px;border:1px solid rgba(255,255,255,.11);box-shadow:0 18px 38px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.12)}
+@media(min-width:1124px){header{margin-left:auto;margin-right:auto;max-width:1100px}}
+header::after{content:"";position:absolute;left:12%;right:12%;bottom:-1px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,rgba(var(--acr),.95),transparent);box-shadow:0 0 14px rgba(var(--acr),.5);pointer-events:none}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.logo{display:flex;align-items:center;gap:10px;min-width:0;position:relative}
+/* blue verified tick logo ke corner par (sirf styling) */
+.logo::before{content:"";position:absolute;left:28px;top:-5px;width:16px;height:16px;z-index:2;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%234A9BFF'/%3E%3Cpath d='M7 12.4l3.2 3.2L17 8.8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.lg{width:38px;height:38px;flex:none;border-radius:11px;background:linear-gradient(145deg,rgba(var(--acr),.22),rgba(var(--acr),.06));border:1px solid rgba(var(--acr),.55);color:var(--ac2);display:grid;place-items:center;font:800 15px var(--fh);letter-spacing:.02em;box-shadow:0 0 18px rgba(var(--acr),.18),inset 0 1px 0 rgba(255,255,255,.12)}
+.logo b{display:block;font-size:17px;font-weight:800;line-height:1.1;color:var(--tx);letter-spacing:-.01em}
+.lg{overflow:hidden}.lg img{width:100%;height:100%;object-fit:cover}.sg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.si .vis{aspect-ratio:4/3}.vb{font-size:11px;color:rgba(245,242,234,.72);font-weight:500}
+/* Logo image ho to transparent logo ke liye halka champagne chip (taake dark/navy hissa nazar aaye) */
+.lg:has(img){width:40px;height:40px;background:linear-gradient(145deg,#FBF4DD,#E8D8A6);padding:2px;border-color:rgba(var(--acr),.7)}
+.lg:has(img) img{object-fit:contain}
+.rt{display:flex;align-items:center;gap:8px}
+.th{position:relative;background:linear-gradient(180deg,var(--ac2) 0%,var(--ac) 52%,rgba(var(--acr),.82) 100%);border:0;border-radius:99px;box-shadow:0 6px 18px rgba(var(--acr),.30),inset 0 1px 0 rgba(255,255,255,.65)}
+/* Theme dropdown: isi website ka apna menu (system pop-up nahi). Button par click = menu neechay girta hai */
+.tb{display:flex;align-items:center;gap:8px;font:700 12px var(--fb);color:var(--on);padding:9px 12px 9px 15px;border-radius:99px;white-space:nowrap}
+.tb svg{color:var(--on);transition:transform .2s}
+.tb[aria-expanded=true] svg{transform:rotate(180deg)}
+.tm{position:absolute;top:calc(100% + 8px);right:0;min-width:100%;background:var(--menu);border:1px solid rgba(var(--acr),.28);border-radius:16px;box-shadow:0 16px 36px rgba(0,0,0,.65);padding:4px;z-index:50;animation:up .18s ease}
+.tm button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;padding:9px 12px;border-radius:12px;font:600 12px var(--fb);white-space:nowrap;color:var(--tx)}
+.tm button:hover{background:rgba(var(--acr),.12)}
+.tm button.on{color:var(--ac);background:rgba(var(--acr),.14)}
+@media(max-width:340px){.tb{font-size:11px;padding:9px 9px 9px 11px;gap:5px}}
+/* Chhoti mobile screen (<=420px): naam aur 'Verified Seller' ek ek line mein rahein, theme button aur call button thora compact */
+@media(max-width:420px){.top{gap:6px}.rt{gap:6px}.logo{gap:8px}.logo>div:last-child{min-width:0}.logo b{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vb{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tb{font-size:11px;padding:8px 9px 8px 12px;gap:5px}.call{width:36px;height:36px}}  /* chhoti screen (320px) par naam ek line mein rahay */
+.call{width:38px;height:38px;border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(var(--acr),.6);display:grid;place-items:center;color:var(--ac);box-shadow:0 0 16px rgba(var(--acr),.14)}
+
+.mb{position:relative;width:38px;height:38px;flex:none;border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(var(--acr),.6);display:grid;place-items:center;color:var(--ac);box-shadow:0 0 16px rgba(var(--acr),.14)}
+.mb .bg{top:-5px;right:-5px}
+@media(max-width:420px){.mb{width:36px;height:36px}.tb svg{display:none}.tb{padding:8px 11px}.rt{gap:5px}}
+@media(max-width:380px){.logo b{font-size:15px}.tb{padding:8px;font-size:10.5px}.top{gap:4px}.rt{gap:4px}.call,.mb{width:34px;height:34px}.lg{width:34px;height:34px;font-size:14px}.logo{gap:7px}}
+
+/* ---------- side panel (slide-out drawer) ---------- */
+#dov{position:fixed;inset:0;z-index:70;background:rgba(2,3,5,.66);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity .28s ease,visibility 0s linear .32s}
+#dov.open{opacity:1;visibility:visible;transition:opacity .28s ease,visibility 0s}
+#dr{position:absolute;top:0;right:0;bottom:0;width:min(84vw,320px);display:flex;flex-direction:column;gap:4px;overflow-y:auto;padding:calc(18px + env(safe-area-inset-top,0px)) 14px calc(18px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,var(--sh1),var(--sh2) 55%);border-left:1px solid rgba(255,255,255,.10);border-radius:26px 0 0 26px;box-shadow:-18px 0 50px rgba(0,0,0,.6),-1px 0 0 rgba(var(--acr),.5);transform:translateX(104%);transition:transform .34s cubic-bezier(.22,.8,.3,1)}
+#dov.open #dr{transform:none}
+#dr .dh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 4px 12px;margin-bottom:6px;border-bottom:1px solid var(--bd)}
+#dr .dh b{font:800 17px var(--fh);letter-spacing:-.01em}
+#dr .x{position:static;flex:none;display:grid;place-items:center}
+.dn{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:13px 14px;border-radius:16px;font:600 14px var(--fb);color:var(--tx);transition:background .15s,color .15s}
+.dn svg{flex:none;color:var(--mu)}
+.dn:hover,.dn:active{background:rgba(var(--acr),.10)}
+.dn.on{color:var(--ac);background:linear-gradient(90deg,rgba(var(--acr),.20),rgba(var(--acr),.04));box-shadow:inset 2px 0 0 var(--ac)}
+.dn.on svg{color:var(--ac);filter:drop-shadow(0 0 6px rgba(var(--acr),.6))}
+.dn .bg{position:static;margin-left:auto;box-shadow:none}
+#dr .df{margin-top:auto;padding:14px 6px 0;color:var(--mu);font-size:11px;line-height:1.5;text-align:center}
+
+/* ---------- search (glass pill, magnifier left, swatch dots right) ---------- */
+.sb{margin-top:12px;display:flex;align-items:center;background:linear-gradient(180deg,var(--pa),var(--pb)) padding-box,linear-gradient(135deg,rgba(255,255,255,.30),rgba(255,255,255,.06) 45%,rgba(var(--acr),.5)) border-box;border:1px solid transparent;border-radius:99px;padding:3px 14px 3px 4px;transition:box-shadow .2s}
+.sb:focus-within{box-shadow:0 0 0 1px rgba(var(--acr),.6),0 0 22px rgba(var(--acr),.22)}
+.sb input{flex:1;min-width:0;border:0;background:none;padding:10px 6px;font:inherit;color:var(--tx);outline:0}
+.sb input::placeholder{color:var(--mu);opacity:1}
+.sb button{order:-1;display:flex;align-items:center;justify-content:center;gap:6px;width:40px;height:40px;padding:0;border-radius:50%;background:none;color:var(--mu);font-weight:700;box-shadow:none}
+.sb button:hover,.sb button:active{color:var(--ac)}
+.sb::after{content:"";order:2;flex:none;width:12px;height:12px;margin-left:6px;border-radius:50%;background:#E5C45E;box-shadow:18px 0 0 #3F83C7,36px 0 0 #E5484D,54px 0 0 #9B59D0;margin-right:60px;pointer-events:none}
+@media(max-width:380px){.sb::after{display:none}}
+.sub{font-size:12px;color:var(--mu);margin-top:14px}
+
+/* ---------- section headers ---------- */
+.sec{display:flex;justify-content:space-between;align-items:center;margin:22px 0 12px;gap:8px}
+.sec h2{font-size:clamp(17px,5vw,21px);font-weight:800;letter-spacing:-.01em;color:var(--tx);display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px}
+/* Flash Deals row: title left, timer pill right (jab jagah kam ho to timer neechay right par aa jata hai) */
+.sec:has(.cd){display:grid;grid-template-columns:1fr auto;align-items:center;row-gap:2px}
+.sec:has(.cd) h2{grid-column:1/-1;justify-content:space-between}
+.sec:has(.cd) .cd{margin-left:auto}
+.sec:has(.cd)>a{grid-column:2;justify-self:end;font-size:12px}
+.sec a{color:var(--ac);font-weight:600;font-size:13px;cursor:pointer;white-space:nowrap}
+/* countdown: ek single silver-edged pill, gold digits */
+.cd{display:flex;gap:5px;align-items:center;font:700 13px var(--fh);color:var(--ac2);padding:7px 15px;border-radius:99px;background:linear-gradient(180deg,var(--cdt),var(--cdb)) padding-box,linear-gradient(135deg,rgba(255,255,255,.7),rgba(255,255,255,.10) 50%,rgba(255,255,255,.45)) border-box;border:1px solid transparent;box-shadow:0 8px 20px rgba(0,0,0,.5),0 0 18px rgba(var(--acr),.10),inset 0 1px 0 rgba(255,255,255,.12);letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.cd span{background:none;color:var(--ac2);padding:0;border-radius:0}
+
+/* ---------- flash deals carousel ---------- */
+.fl{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 26px;scrollbar-width:none}
+.fl::-webkit-scrollbar{display:none}
+.fc,.card,.ct{background:linear-gradient(160deg,var(--s1) 0%,var(--s2) 52%,var(--s3) 100%) padding-box,linear-gradient(145deg,rgba(255,255,255,.38),rgba(255,255,255,.07) 36%,rgba(255,255,255,.05) 62%,rgba(var(--acr),.42)) border-box;border:1px solid transparent;border-radius:20px;box-shadow:var(--sh),inset 0 1px 0 rgba(255,255,255,.08);transition:transform .2s}
+.fc{flex:0 0 min(88%,340px);scroll-snap-align:start;position:relative;padding:14px 14px 16px;cursor:pointer;overflow:hidden}
+.fc{box-shadow:0 10px 20px -6px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.08)} /* shadow carousel ke andar hi rahay (clip na ho) */
+.fc:hover,.card:hover{transform:translateY(-3px)}
+.fc:active,.card:active{transform:scale(.985)}
+/* ribbon: gold diagonal, top-right corner */
+.rb{position:absolute;top:22px;right:-42px;left:auto;width:150px;transform:rotate(45deg);text-align:center;background:linear-gradient(180deg,var(--hl) 0%,var(--ac2) 28%,var(--ac) 70%,rgba(var(--acr),.8));color:var(--on);font:800 11px var(--fh);letter-spacing:.05em;padding:5px 0;z-index:2;box-shadow:0 4px 12px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.55)}
+/* image frame: dark spotlight, gold hairline, soft vignette */
+.vis{position:relative;display:grid;place-items:center;aspect-ratio:1;border-radius:14px;background:radial-gradient(circle at 50% 38%,var(--vs) 0%,var(--vm) 62%,var(--ve) 100%);overflow:hidden;border:1px solid rgba(var(--acr),.30)}
+.vis::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),inset 0 -46px 54px -34px rgba(0,0,0,.6)}
+.vis svg{width:80%;height:80%}.vis img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.fc .vis{aspect-ratio:4/3;border-radius:14px;border:1px solid rgba(var(--acr),.85);box-shadow:0 0 0 1px rgba(var(--acr),.12),0 0 28px rgba(var(--acr),.16)}
+.pr{font-weight:800;color:var(--ac);font-size:15px;background:linear-gradient(180deg,var(--ac2),var(--ac) 70%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.old{color:var(--old);text-decoration:line-through;font-size:11px;font-weight:500;white-space:nowrap}
+/* FIX: gap price ke right par rakha (old ke left par nahi) taake agar purani price neechay chali jaye to bhi left se seedhi rahe */
+.pr:has(+.old){margin-right:6px}
+.fc .nm{font-size:16px;font-weight:700;line-height:1.28;margin:14px 0 6px;letter-spacing:-.005em}
+.fc .pr{font-size:24px;letter-spacing:-.01em}
+.fc .old{font-size:14px}
+.bar{height:6px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden;margin:10px 0 6px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--ac2));border-radius:9px;box-shadow:0 0 10px rgba(var(--acr),.45)}
+.sm{font-size:11px;color:var(--mu)}
+.fc .sm{font-size:12px}
+.nm{font-weight:600;font-size:13px;line-height:1.3;margin:10px 0 4px;color:var(--tx);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+
+/* ---------- categories ---------- */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:10px;scroll-margin-top:130px}
+.ct{padding:8px 6px 8px;text-align:center;cursor:pointer;border-radius:18px}
+.ct .vis{aspect-ratio:1/.9;border-radius:12px}
+.ct span.l{display:block;font-size:11px;font-weight:600;margin-top:7px;line-height:1.2;color:var(--tx)}
+.ct.on{background:linear-gradient(rgba(var(--acr),.17),rgba(var(--acr),.17)) padding-box,linear-gradient(var(--s2),var(--s2)) padding-box,linear-gradient(145deg,var(--ac2),rgba(var(--acr),.55)) border-box;box-shadow:0 0 0 1px rgba(var(--acr),.3),0 10px 28px rgba(var(--acr),.22);transform:scale(1.04)}
+.ct.on span.l{color:var(--ac2)}
+
+/* ---------- product grid ---------- */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:1fr;align-items:stretch;gap:12px}.grid>*{min-width:0}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr);gap:16px}.cats{gap:16px}.fc{flex-basis:320px}}
+.card{padding:10px 10px 12px;cursor:pointer;display:flex;flex-direction:column;height:100%}
+.tag{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:inline-block;align-self:flex-start;font-size:10px;font-weight:700;padding:3px 9px;border-radius:99px;background:rgba(var(--acr),.12);border:1px solid rgba(var(--acr),.28);color:var(--ac2);margin-top:10px}
+.sp{min-height:2.9em;font-size:11px;color:var(--mu);margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.row{display:flex;gap:6px;margin-top:auto;padding-top:8px}
+.ic{width:38px;height:36px;border-radius:99px;border:1px solid rgba(var(--acr),.6);background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02));color:var(--ac);display:grid;place-items:center;flex:none}
+
+/* ---------- buttons (gold pill, glass outline, whatsapp) ---------- */
+.bt{display:block;flex:1;padding:9px 12px;border-radius:99px;background:linear-gradient(180deg,var(--hl) 0%,var(--ac2) 18%,var(--ac) 58%,rgba(var(--acr),.78) 100%);color:var(--on);font-weight:700;font-size:12px;text-align:center;text-decoration:none;border:0;box-shadow:0 8px 20px rgba(var(--acr),.26),inset 0 1px 0 rgba(255,255,255,.6);transition:transform .15s}
+.bt:active{transform:scale(.97)}
+.bt.wa{background:linear-gradient(180deg,#3BE07F,#1FB765 55%,#128C7E);color:#fff;box-shadow:0 6px 16px rgba(37,211,102,.22),inset 0 1px 0 rgba(255,255,255,.4)}
+.bt.out{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));color:var(--ac);border:1px solid rgba(var(--acr),.65);box-shadow:none}
+/*.big{width:100%;padding:12px;font-size:14px;border-radius:12px;margin-top:10px;flex:none}*/
+
+.big{width:100%;max-width:100%;min-width:0;padding:13px;font-size:14px;border-radius:99px;margin-top:10px;flex:1 1 0}
+
+
+.chip{background:rgba(var(--acr),.14);border:1px solid rgba(var(--acr),.3);color:var(--ac2);font-weight:600;font-size:12px;padding:4px 11px;border-radius:99px;margin-left:6px}
+.empty{grid-column:1/-1;text-align:center;padding:30px 10px;color:var(--mu)}
+footer{text-align:center;color:var(--mu);font-size:12px;margin-top:28px;padding:0 16px}
+
+/* FIX: cart khali ho to red '0' badge chhup jaye (hidden ko display:grid override kar raha tha) */
+.bg[hidden]{display:none}
+.bg{position:absolute;top:-6px;right:6px;background:linear-gradient(180deg,var(--ac2),var(--ac));color:var(--on);font-size:10px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;display:grid;place-items:center;font-weight:800;box-shadow:0 0 0 2px var(--so)}
+
+/* ---------- bottom sheet / modal ---------- */
+#ov{position:fixed;inset:0;z-index:60;background:rgba(2,3,5,.66);display:none;align-items:flex-end;justify-content:center;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+#ov.open{display:flex}
+#sh{background:linear-gradient(180deg,var(--sh1),var(--sh2) 40%);width:100%;max-width:520px;max-height:92vh;overflow:auto;overflow-x:hidden;border-radius:26px 26px 0 0;border:1px solid rgba(255,255,255,.09);border-bottom:0;box-shadow:0 -18px 50px rgba(0,0,0,.6),0 -1px 0 rgba(var(--acr),.55);padding:20px 16px calc(18px + env(safe-area-inset-bottom,0px));position:relative;animation:up .28s ease}
+@media(min-width:760px){#ov{align-items:center}#sh{border-radius:26px;border-bottom:1px solid rgba(255,255,255,.09)}}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.x{position:absolute;top:12px;right:14px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.09);border:0;color:var(--tx);z-index:3}
+#sh h3{font-size:19px;padding-right:40px;letter-spacing:-.01em}
+.spec{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.spec li{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);padding:7px 10px;border-radius:10px;font-size:12px}
+.rule{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07);border-left:2px solid rgba(var(--acr),.8);border-radius:12px;padding:10px 12px;font-size:12px;margin:10px 0;line-height:1.55}
+.qr{display:flex;align-items:center;justify-content:space-between;margin:12px 0 4px}
+.q{display:flex;align-items:center;gap:14px}
+.q button{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.09);border:0;font-size:18px;font-weight:700;color:var(--tx)}
+.ci{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--bd)}
+.ci .vis{width:64px;flex:none;border-radius:12px}
+.ci .in{flex:1;min-width:0}
+.ci .q{gap:10px;margin-top:4px}.ci .q button{width:28px;height:28px;font-size:16px}
+.tot{display:flex;justify-content:space-between;align-items:center;margin:14px 0 4px;font-weight:600}
+.inp{width:100%;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:var(--tx);font:inherit;margin-top:8px}
+.inp::placeholder{color:var(--mu);opacity:1}
+.tgr{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.sw{flex:none;position:relative;width:50px;height:30px;border-radius:99px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);transition:background .2s,border-color .2s}
+.sw i{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:var(--tx);box-shadow:0 2px 6px rgba(0,0,0,.5);transition:transform .22s ease,background .2s}
+.sw.on{background:linear-gradient(180deg,var(--ac2),var(--ac));border-color:rgba(var(--acr),.75)}
+.sw.on i{transform:translateX(20px);background:var(--on)}
+.inp:focus{border-color:rgba(var(--acr),.7);box-shadow:0 0 0 3px rgba(var(--acr),.14);outline:0}
+.inp.bad,.inp.bad:focus{border-color:rgba(255,92,108,.95);box-shadow:0 0 0 3px rgba(255,92,108,.2)}
+.err{margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(255,92,108,.12);border:1px solid rgba(255,92,108,.55);color:#FF8A95;font-size:12.5px;font-weight:600;line-height:1.4}
+.lnk{color:var(--ac);font-weight:600;font-size:12px;padding:4px;text-decoration:none}
+#ts{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--menu);border:1px solid rgba(var(--acr),.45);color:var(--tx);padding:10px 18px;border-radius:99px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:80;white-space:nowrap;box-shadow:0 10px 28px rgba(0,0,0,.6)}
+#ts.on{opacity:1;transform:translate(-50%,0)}
+/* Theme badalte waqt (html par .nt lagti hai) saari transitions band: poori website ek hi saath badalti hai */
+.nt *,.nt *::before,.nt *::after{transition:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.hbn{position:relative;margin-top:10px;height:min(calc((100vw - 40px)*.558),320px);border-radius:16px;overflow:hidden;background:radial-gradient(circle at 50% 40%,var(--vs),var(--ve));border:1px solid rgba(var(--acr),.55);box-shadow:0 0 0 1px rgba(0,0,0,.35),0 8px 22px rgba(0,0,0,.45),0 0 20px rgba(var(--acr),.12)}
+.hbn img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.hbn::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(180deg,rgba(var(--h2),.55) 0%,rgba(var(--h2),.12) 32%,rgba(var(--h2),.10) 62%,rgba(var(--h2),.62) 100%),linear-gradient(135deg,rgba(255,255,255,.07),transparent 40%);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 0 28px rgba(0,0,0,.35)}
+header:has(.hbn){top:calc(env(safe-area-inset-top,0px) - 62px - min(calc((100vw - 40px)*.558),320px))}
+/* ---------- Call / WhatsApp number picker (isi bottom sheet mein khulta hai, theme colors) ---------- */
+.npk{display:grid;gap:8px}
+.np{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-left:2px solid rgba(var(--acr),.8);color:var(--tx);-webkit-tap-highlight-color:transparent;transition:background .15s,border-color .15s}
+.np:hover,.np:active{background:rgba(var(--acr),.12);border-color:rgba(var(--acr),.55)}
+.npi{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:var(--ac);background:linear-gradient(145deg,rgba(var(--acr),.22),rgba(var(--acr),.06));border:1px solid rgba(var(--acr),.45)}
+.np.wa .npi{color:#25D366;background:rgba(37,211,102,.12);border-color:rgba(37,211,102,.5)}
+.npt{flex:1;min-width:0}
+.npt b{display:block;font-size:14px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.npt small{display:block;font-size:13px;color:var(--mu);margin-top:2px;letter-spacing:.02em}
+.npc{flex:none;color:var(--mu);font-size:22px;line-height:1}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <div class="top">
+    <div class="logo"><div class="lg" id="lg"></div><div><b id="bn"></b><span class="vb" id="vt"></span></div></div>
+    <div class="rt"><div class="th" id="th"></div><a class="call" href="#" aria-label="Call" id="callIc"></a><button class="mb" id="mb" type="button" aria-label="Open menu" aria-haspopup="dialog" aria-expanded="false" onclick="dopen()"></button></div>
+  </div>
+  <div class="hbn"><img src="Images/Lahore_Laptop_Showroom.jpg" alt="Lahore Laptop Showroom" width="1376" height="768" decoding="async" fetchpriority="high" onerror="this.closest('.hbn').remove()"></div>
+  <div class="sb"><input id="q" type="search" placeholder="Search HP, Dell, Lenovo laptops..." aria-label="Search products" autocomplete="off"><button id="sbtn" aria-label="Search">Search</button></div>
+</div></header>
+
+<main class="w">
+  <p class="sub" id="tg"></p>
+
+  <div class="sec"><h2>Flash Deals • Bulk Stock <span class="cd" id="cd"></span></h2><a onclick="clr();go('cat')">Shop More &gt;</a></div>
+  <div class="fl" id="fl"></div>
+
+  <div class="sec" id="catsec"><h2>Popular Categories For You</h2><a onclick="go('cat')">Scroll More &gt;</a></div>
+  <div class="cats" id="cats"></div>
+
+  <div class="sec" id="cat" style="scroll-margin-top:130px"><h2>Just For You <span class="chip" id="chip" hidden></span></h2><span class="sm" id="cnt"></span></div>
+  <div class="grid" id="grid"></div>
+</main>
+<footer id="ft"></footer>
+
+<div id="dov" onclick="if(event.target===this)dclose()"><aside id="dr" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="dh"><b>Menu</b><button class="x" type="button" aria-label="Close menu" onclick="dclose()"></button></div>
+  <button id="n-home" class="dn on" onclick="tab('home')"></button>
+  <button id="n-cats" class="dn" onclick="tab('cats')"></button>
+  <button id="n-cart" class="dn" onclick="tab('cart')"></button>
+  <button id="n-info" class="dn" onclick="tab('info')"></button>
+  <button id="n-settings" class="dn" onclick="tab('settings')"></button>
+  <div class="df" id="dft"></div>
+</aside></div>
+<div id="ov" onclick="if(event.target===this)shut()"><div id="sh" role="dialog" aria-modal="true"></div></div>
+<div id="ts"></div>
+
+<script>
+// #########################################################################
+// ##  MASTER CONTROL PANEL — SIRF YAHIN SAY SAB KUCH CHANGE KARAIN        ##
+// ##  Rules: 1) Sirf "..." ke andar wali cheez badlain                    ##
+// ##         2) Har line ke end ka comma (,) na mitayein                  ##
+// ##         3) Image na ho to imagePath ko "" khali chhor dein           ##
+// #########################################################################
+
+// =========================================================
+// # SHOP NAME, LOGO & BRANDING YAHAN SAY CHANGE KARAIN
+// =========================================================
+const BRAND = {
+  shopName: "Lahore Laptop",          // Dukaan ka naam (header, WhatsApp message aur Shop Info mein)
+  logoText: "LL",                      // Logo ke dabbay mein 2 harf (jab logo image na ho)
+  logoImagePath: "",                   // Logo image ka path/naam, e.g. "images/logo.png". Khali "" = text logo (LL) chalay ga
+  verifiedText: "✔ Verified Seller",   // Naam ke neechay chota badge
+  tagline: "Used & Wholesale Laptops in Lahore (HP, Dell, Lenovo, Chromebook) • Repair, Exchange & OS Setup", // Search bar ke neechay wali line
+  about: "Lahore Laptop (Shop No 35, 2nd Floor, Rafi Plaza, Hall Road, Garhi Shahu, Lahore) offers used and wholesale laptops (HP, Dell, Lenovo, ThinkPad/X1, Chromebooks), one-shot bulk lots, laptop exchange/upgrade, hardware/software repair, Windows/macOS & MS Office/Photoshop setup, with in-store pickup and delivery.", // Shop Info mein "About" box
+  pageTitle: "Lahore Laptop — Used Laptops, Hall Road, Lahore", // Browser tab ka title
+  footerText: "Lahore Laptop • Shop No 35, 2nd Floor, Rafi Plaza, Hall Road, Garhi Shahu, Lahore • 0333 4033381", // Sab say neechay wali line
+};
+
+// =========================================================
+// # WHATSAPP, PHONE & EMAIL YAHAN SAY CHANGE KARAIN
+// =========================================================
+const CONTACT = {
+  // ★ CALL + WHATSAPP NUMBERS (EK HI JAGAH) ★ — yahan likha number header Call button, Shop Info, Order Now aur Cart ke WhatsApp order, sab mein khud lag jata hai.
+  // Is number se call link tel:+923334033381 aur WhatsApp link https://wa.me/923334033381 khud ban jatay hain.
+  // Number kisi bhi shakal mein likhain: "03334033381", "+923334033381", "923334033381" ya "0333-4033381" — sab sahi normalize hotay hain.
+  // 1 number = Call seedha dial hota hai aur WhatsApp seedha us number par jata hai. 2 ya zyada numbers = customer ko sleek list milti hai (Number 1, Number 2, ...) jis mein se woh chunta hai.
+  // Naya number add karna ho to ek line copy karke paste karein. Hatana ho to poori line delete kar dein.
+  // use: "both" (Call + WhatsApp dono) | "call" (sirf Call, e.g. landline) | "whatsapp" (sirf WhatsApp). Likhna zaroori nahi, khali chhorain to "both" hoga.
+  numbers: [
+    { label: "Lahore Laptop", number: "03334033381", use: "both" },
+    // { label: "Number 2", number: "03XXXXXXXXX", use: "both" },
+  ],
+  whatsappNumber: "",             // Purana tareeqa (OPTIONAL): sirf tab chalta hai jab upar numbers list khali ho. Warna khali "" chhorain
+  phoneNumber: "",                // Purana tareeqa (OPTIONAL): sirf tab chalta hai jab upar numbers list khali ho. Warna khali "" chhorain
+  email: "",                      // Email (agar ho to likhain, warna khali "" chhor dein — site par khud chhup jaye ga)
+};
+
+// =========================================================
+// # LOCATION, ADDRESS, MAP LINK & TIMINGS YAHAN SAY CHANGE KARAIN
+// =========================================================
+const LOCATION = {
+  locationAddress: "Shop No 35, 2nd Floor, Rafi Plaza, Hall Road, Garhi Shahu, Lahore, 54000, Pakistan", // Poora address
+  shopTimings: "10:00 AM – 10:00 PM",  // Shop Info mein "Shop Timings" box (khali "" = box chhup jaye ga)
+  googleMapsLink: "",             // Google Maps ka link. Khali "" = upar wale address say Maps search khud ban jaye ga
+};
+
+// =========================================================
+// # FONTS, THEME & COLORS YAHAN SAY CHANGE KARAIN
+// =========================================================
+const LOOK = {
+  fontFamily: "Inter",               // Body font — Google Fonts ka naam yahan change karain (e.g. "Poppins")
+  headingFont: "Plus Jakarta Sans",  // Headings aur prices ka font
+  themeName: "coral",                // Theme: "coral" (Daraz orange) | "blue" | "emerald" | "dark"
+  allowThemeSwitcher: true,          // true = customer theme badal sakta hai | false = sirf upar wali theme
+  accentColor: "",                   // Optional: apna main color e.g. "#E11D48". Khali "" = theme ka color
+  accentColor2: "",                  // Optional: dosra (gradient) color. Khali "" = main color wala
+};
+
+// =========================================================
+// # IMAGE FOLDER & WARRANTY TEXT YAHAN SAY CHANGE KARAIN
+// =========================================================
+const SETTINGS = {
+  imageFolder: "Images/",   // Agar sab images kisi folder mein hain to yahan likhain e.g. "images/". Phir imagePath mein sirf "pc-01.jpg" likhna kaafi hai
+  warrantyText: "7-day testing warranty — check the item at the shop before payment.", // Har product ke modal mein dikhta hai
+};
+
+// =========================================================
+// # SHOP KI IMAGES (Shop Info mein gallery) YAHAN SAY CHANGE KARAIN
+// =========================================================
+// Nai image: ek line copy karke id badal dein. Hatana ho to poori line delete kar dein. imagePath "" ho to wo image nahi dikhe gi.
+const SHOP_IMAGES = [
+  { id: "01", imagePath: "", caption: "Shop front — Rafi Plaza, Hall Road" },  // imagePath: e.g. "shop-01.jpg"
+  { id: "02", imagePath: "", caption: "Inside the shop" },
+];
+
+// =========================================================
+// # CATEGORIES YAHAN SAY CHANGE KARAIN (8 tiles)
+// =========================================================
+// key = chota unique naam (products mein yahi use hota hai) | label = screen par naam | graphic = tile ki drawing
+// graphic options: laptop, thinkpad, macbook, charger, ram, ssd, lot, repair
+// imagePath: photo ka naam (SETTINGS.imageFolder = "Images/" ke andar). Photo na mile ya "" ho to graphic dikhta hai.
+
+const CATEGORIES = [
+  { key: "hp",       label: "HP Laptops",         graphic: "laptop",   imagePath: "hp-i5-10th-8-256.jpg" },
+  { key: "dell",     label: "Dell Laptops",       graphic: "laptop",   imagePath: "dell-latitude-pro.jpg" },
+  { key: "lenovo",   label: "Lenovo ThinkPad",    graphic: "thinkpad", imagePath: "lenovo-thinkpad-x1.jpg" },
+  { key: "bulk",     label: "Bulk / Chromebooks", graphic: "lot",      imagePath: "chromebook-bulk-lot.jpg" },
+  { key: "services", label: "Repair & Windows",   graphic: "repair",   imagePath: "windows-on-chromebook.jpg" },
+  { key: "chg",      label: "Chargers & Parts",   graphic: "charger",  imagePath: "laptop-charger.jpg" },
+  { key: "mem",      label: "RAM & SSD",          graphic: "ram",      imagePath: "" },
+  { key: "budget",   label: "Budget Laptops",     graphic: "laptop",   imagePath: "hp-black-laptop.jpg" },
+];
+
+// =========================================================
+// # GOOGLE SHEET (LIVE PRODUCTS) YAHAN SAY CHANGE KARAIN
+// =========================================================
+// Products, prices, stock aur flash deals ab Google Sheet se aatay hain: Sheet mein price badlen, website khud update ho jaye gi (1-5 minute mein).
+// csvUrl = Sheet ka "Publish to web" wala CSV link. Khali "" likhain to Sheet band aur neechay wala CATALOG chalay ga.
+// Agar Sheet na khule ya internet slow ho to website pichla dekha hua data (ya neechay wala CATALOG) dikhati hai, kabhi khali nahi hoti.
+// scriptUrl = (OPTIONAL, behtareen) Google Apps Script "Web app" ka /exec link. Isse Sheet ki tabdeeli lagbhag foran aati hai.
+//             Khali "" ho ya na chalay to upar wala csvUrl istemal hota hai (Google ka "Publish to web" link, jis mein 5 minute tak purana data aa sakta hai).
+const SHEET = {
+  scriptUrl: "",
+  csvUrl: "",
+};
+
+// =========================================================
+// # HARDWARE PRODUCTS — ID, IMAGE PATH & PRICE YAHAN SAY CHANGE KARAIN
+// =========================================================
+// (Ab ye CATALOG sirf BACKUP hai — asal products Google Sheet se aatay hain. Sheet na chalay tab ye dikhta hai.)
+// NAYA ITEM ADD KARNA:  koi bhi ek { ... }, wali line copy karein, neechay paste karein, id aur baqi cheezen badal dein.
+// IMAGE BADALNA:        imagePath mein naam likhain e.g. "pc-01.jpg" ya "images/pc-01.jpg". Khali "" = default graphic.
+// PRICE BADALNA:        price mein number likhain: 13690 ya "13,690" — dono theek hain. Site khud "Rs. 13,690" dikhaye gi.
+// ITEM HATANA:          poori { ... }, line delete kar dein (ya line mein show:false likh dein). Baqi site nahi bigray gi.
+// FIELDS:  id = ID number | name = naam | price/oldPrice = rate (oldPrice 0 = cut price nahi) | categories = upar wali category keys
+//          tag = "Combo: ..." ya "Single Part" | specs = details, " • " se alag | bundleRule = kya kya shamil hai
+//          graphic = image na ho to ye drawing | flashDeal = Flash Deals strip mein dikhana ho to {ribbon, available, sold}, warna null
+const CATALOG = [
+  // ---- ITEM 01 ----
+  { id: "01", imagePath: "hp-i5-10th-8-256.jpg", name: "HP Laptop Core i5 10th Gen (8GB / 256GB SSD)", price: 58500, oldPrice: 63000, categories: ["hp"], tag: "Used Laptop", graphic: "laptop",
+    specs: "Core i5 10th Gen • 8GB RAM • 256GB SSD • 14 inch • Windows 10/11", bundleRule: "Laptop with charger. Bag and other accessories not included.", flashDeal: { ribbon: "SAVE 7%", available: 40, sold: 16 } },
+  // ---- ITEM 02 ----
+  { id: "02", imagePath: "hp-silver-laptop.jpg", name: "HP Silver Business Laptop (8GB RAM / 256GB SSD)", price: 42500, oldPrice: 0, categories: ["hp", "budget"], tag: "Used Laptop", graphic: "laptop",
+    specs: "8GB RAM • 256GB SSD • 14 inch • Business series • Windows 10/11", bundleRule: "Laptop with charger. Bag and other accessories not included.", flashDeal: null },
+  // ---- ITEM 03 ----
+  { id: "03", imagePath: "hp-black-laptop.jpg", name: "HP Matte Black Laptop (Core i5 / 8GB / 256GB)", price: 44500, oldPrice: 0, categories: ["hp", "budget"], tag: "Used Laptop", graphic: "laptop",
+    specs: "Core i5 • 8GB RAM • 256GB SSD • Matte black finish • Windows 10/11", bundleRule: "Laptop with charger. Bag and other accessories not included.", flashDeal: null },
+  // ---- ITEM 04 ----
+  { id: "04", imagePath: "lenovo-thinkpad-x1.jpg", name: "Lenovo ThinkPad X1 Series Business Laptop", price: 78000, oldPrice: 85000, categories: ["lenovo"], tag: "Used Laptop", graphic: "thinkpad",
+    specs: "ThinkPad X1 series • Core i5 / i7 • 8GB RAM • 256GB SSD • Slim & lightweight", bundleRule: "Laptop with charger. Bag and other accessories not included.", flashDeal: { ribbon: "SAVE 8%", available: 25, sold: 11 } },
+  // ---- ITEM 05 ----
+  { id: "05", imagePath: "lenovo-thinkpad-pro.jpg", name: "Lenovo ThinkPad 14-inch Business Laptop", price: 46500, oldPrice: 0, categories: ["lenovo"], tag: "Used Laptop", graphic: "thinkpad",
+    specs: "ThinkPad • 14 inch • 8GB RAM • 256GB SSD • Business series • Windows 10/11", bundleRule: "Laptop with charger. Bag and other accessories not included.", flashDeal: null },
+  // ---- ITEM 06 ----
+  { id: "06", imagePath: "dell-latitude-pro.jpg", name: "Dell Latitude Business Laptop (8GB / 256GB SSD)", price: 43500, oldPrice: 0, categories: ["dell", "budget"], tag: "Used Laptop", graphic: "laptop",
+    specs: "Dell Latitude • 8GB RAM • 256GB SSD • 14 inch • Windows 10/11", bundleRule: "Laptop with charger. Bag and other accessories not included.", flashDeal: null },
+  // ---- ITEM 07 ----
+  { id: "07", imagePath: "chromebook-bulk-lot.jpg", name: "Chromebook One-Shot Bulk Deal (4GB/16GB & 4GB/32GB Mixed)", price: 120000, oldPrice: 130000, categories: ["bulk"], tag: "Bulk Lot: 10 Units", graphic: "lot",
+    specs: "10 Chromebooks • Mixed 4GB/16GB and 4GB/32GB • Sold as one lot", bundleRule: "Sold as one full lot of mixed models. Wholesale rate applies to the whole lot only. Confirm exact quantity on WhatsApp.", flashDeal: { ribbon: "BULK DEAL", available: 8, sold: 5 } },
+  // ---- ITEM 08 ----
+  { id: "08", imagePath: "windows-on-chromebook.jpg", name: "Windows Installation on Chromebook Service", price: 1500, oldPrice: 0, categories: ["services"], tag: "Service", graphic: "repair",
+    specs: "Windows installation • Drivers setup • Done at the shop", bundleRule: "Service charge only; laptop not included. Please confirm your Chromebook model on WhatsApp first.", flashDeal: null },
+  // ---- ITEM 09 ----
+  { id: "09", imagePath: "laptop-repair-service.jpg", name: "Laptop Repair, Exchange, OS & Software Setup", price: 1000, oldPrice: 0, categories: ["services"], tag: "Service • Starting Price", graphic: "repair",
+    specs: "Hardware & software repair • Windows & macOS install • MS Office • Adobe Photoshop • Data backup & recovery • Laptop exchange / upgrade", bundleRule: "Starting price only. Final charges depend on the fault or work required. Please confirm on WhatsApp.", flashDeal: null },
+  // ---- ITEM 10 ----
+  { id: "10", imagePath: "laptop-charger.jpg", name: "Laptop Charger (HP / Dell / Lenovo Tested)", price: 2800, oldPrice: 3300, categories: ["chg"], tag: "Accessory", graphic: "charger",
+    specs: "HP / Dell / Lenovo models • Tested at the shop", bundleRule: "Charger only. Please confirm your laptop model on WhatsApp before ordering.", flashDeal: { ribbon: "SAVE 15%", available: 150, sold: 60 } },
+  // ---- ITEM 11 ----
+  { id: "11", imagePath: "", name: "8GB DDR4 Laptop RAM 2666MHz", price: 6500, oldPrice: 7500, categories: ["mem"], tag: "Accessory", graphic: "ram",
+    specs: "8GB • DDR4 • 2666MHz • SO-DIMM", bundleRule: "Single 8GB stick. Please confirm compatibility with your laptop model.", flashDeal: null },
+  // ---- ITEM 12 ----
+  { id: "12", imagePath: "", name: "256GB SATA SSD for Laptops 2.5 inch", price: 7500, oldPrice: 0, categories: ["mem"], tag: "Accessory", graphic: "ssd",
+    specs: "256GB • SATA III • 2.5 inch • Laptop upgrade", bundleRule: "SSD only. Please confirm compatibility with your laptop model.", flashDeal: null },
+  // ---- NAYA ITEM YAHAN PASTE KARAIN (is line ke upar) ----
+];
+
+// #########################################################################
+// ##  NEECHAY KUCH BHI CHANGE NA KARAIN — ye site ka engine hai           ##
+// #########################################################################
+const num=v=>typeof v=='number'?Math.round(v):parseInt(String(v||'').replace(/[^\d]/g,''),10)||0;
+const digits=v=>String(v||'').replace(/\D/g,'');
+const imgSrc=f=>{f=String(f||'').trim();return !f?'':(/^(https?:|data:|\/|\.)/.test(f)||f.includes('/'))?f:SETTINGS.imageFolder+f};
+/* ===== Call / WhatsApp numbers: ek hi list (CONTACT.numbers) se tel: aur wa.me dono ===== */
+// 0333..., +92333..., 92333..., 0333-4033381, 333 4033381 — sab ko international digits (92333...) bana deta hai
+const normNum=v=>{let d=digits(v);if(d.startsWith('00'))d=d.slice(2);if(d.startsWith('0'))d='92'+d.slice(1);else if(d.length==10&&d[0]=='3')d='92'+d;return d};
+const showN=n=>n.startsWith('92')&&n.length==12?'0'+n.slice(2,5)+' '+n.slice(5):'+'+n;
+const NUMS=(()=>{const L=[],add=(lb,nm,u)=>{const n=normNum(nm);if(n.length<10||n.length>15)return;u=String(u||'both').toLowerCase();const c=u!='whatsapp',w=u!='call',e=L.find(x=>x.n==n);if(e){e.c=e.c||c;e.w=e.w||w;if(!e.lb)e.lb=String(lb||'').trim();return}L.push({n,lb:String(lb||'').trim(),c,w})};
+  (Array.isArray(CONTACT.numbers)?CONTACT.numbers:[]).forEach(x=>x&&typeof x=='object'?add(x.label,x.number,x.use):add('',x,'both'));
+  if(!L.length){add('',CONTACT.phoneNumber,'call');add('',CONTACT.whatsappNumber,'whatsapp')}
+  L.forEach((x,i)=>{x.lb=x.lb||'Number '+(i+1)});return L})();
+const callN=NUMS.filter(x=>x.c),waN=NUMS.filter(x=>x.w);
+const SHOP={wa:(waN[0]||{}).n||'',phone:(callN[0]||{}).n||'',plus:LOCATION.plusCode,addr:LOCATION.locationAddress};
+const WARR=SETTINGS.warrantyText,TK='st_theme_'+LOOK.themeName;
+const MAP=(LOCATION.googleMapsLink||'').trim()||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(LOCATION.plusCode||LOCATION.mapSearchText||LOCATION.locationAddress);
+/*const CATS=CATEGORIES.map(c=>[c.key,c.label,c.graphic]);*/
+/* const CATS=CATEGORIES.map(c=>[c.key,c.label,c.graphic]); */
+const CATS=CATEGORIES.map(c=>[c.key,c.label,c.graphic,imgSrc(c.imagePath)]);
+  
+const mkProducts=L=>L.filter(p=>p.show!==false).map(p=>({id:String(p.id).replace(/[^\w-]/g,''),n:p.name,p:num(p.price),o:num(p.oldPrice),c:p.categories||[],t:p.tag||'',s:p.specs||'',a:p.graphic||'laptop',img:imgSrc(p.imagePath),r:p.bundleRule||'',deal:p.flashDeal?{rb:p.flashDeal.ribbon,av:p.flashDeal.available,sd:p.flashDeal.sold}:null}));
+let products=mkProducts(CATALOG);
+
+/* ===== helpers ===== */
+const $=s=>document.querySelector(s),fmt=n=>'Rs. '+n.toLocaleString('en-US'),prod=id=>products.find(p=>p.id==id);
+const ls=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},W=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+
+/* ===== Google Sheet se live products (CATALOG sirf backup) ===== */
+const SHEET_KEY='ll_sheet_v1';
+// CSV text ko rows mein todta hai (quotes, commas aur multi-line sab sambhalta hai)
+const csvRows=t=>{const R=[];let r=[],f='',q=false;t=String(t||'').replace(/^\ufeff/,'');
+  for(let i=0;i<t.length;i++){const c=t[i];
+    if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
+    else if(c=='"')q=true;
+    else if(c==','){r.push(f);f=''}
+    else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;r.push(f);f='';R.push(r);r=[]}
+    else f+=c}
+  if(f!==''||r.length){r.push(f);R.push(r)}return R};
+const sn=v=>Math.round(parseFloat(String(v||'').replace(/,/g,'').replace(/[^\d.]/g,''))||0);
+// Sheet ki rows ko CATALOG jaisi shakal deta hai. Header na mile ya koi valid row na ho to null (yani backup chalay ga)
+const sheetToCatalog=t=>{const R=csvRows(t).filter(r=>r.some(x=>String(x).trim()));if(R.length<2)return null;
+  const H=R[0].map(h=>String(h).trim().toLowerCase());if(H.indexOf('name')<0||H.indexOf('price')<0)return null;
+  const g=(r,k)=>{const i=H.indexOf(k.toLowerCase());return i<0||r[i]==null?'':String(r[i]).trim()};
+  const L=R.slice(1).map((r,k)=>{const rb=g(r,'dealRibbon'),av=sn(g(r,'dealAvailable')),sd=sn(g(r,'dealSold'));
+    return{id:g(r,'id')||('r'+(k+1)),show:!/^(false|0|no|n)$/i.test(g(r,'show')||'true'),imagePath:g(r,'imagePath'),name:g(r,'name'),price:sn(g(r,'price')),oldPrice:sn(g(r,'oldPrice')),
+      categories:g(r,'categories').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean),tag:g(r,'tag'),graphic:(g(r,'graphic')||'laptop').toLowerCase(),specs:g(r,'specs'),bundleRule:g(r,'bundleRule'),
+      flashDeal:(rb||av||sd)?{ribbon:rb,available:(av+sd)?av:1,sold:sd}:null}}).filter(p=>p.name&&p.price>0);
+  return L.length?L:null};
+let shownSrc='';
+{const c=(SHEET.scriptUrl||SHEET.csvUrl)?ls(SHEET_KEY,null):null;if(Array.isArray(c)&&c.length){products=mkProducts(c);shownSrc=JSON.stringify(c)}} // pichli dafa ka Sheet data foran (net ka intezar nahi)
+function useSheet(L){const np=mkProducts(L);if(JSON.stringify(np)===JSON.stringify(products))return;products=np;if(cat!='all'&&!CATS.some(x=>x[0]==cat))cat='all';rFlash();rCat();upd();if(cur=='p'){prod(cp)?draw():shut()}} // khuli product sheet ko hi dobara banata hai (cart ke input ko nahi chherta)
+function loadSheet(){const us=[SHEET.scriptUrl,SHEET.csvUrl].map(x=>String(x||'').trim()).filter(Boolean);if(!us.length||typeof fetch!='function')return;
+  // pehla link chalay to wahi, warna agla; har dafa naya (cache-bust) request taake Google/browser ka purana jawab na aaye
+  const go=i=>{if(i>=us.length)return;fetch(us[i]+(us[i].includes('?')?'&':'?')+'_='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const L=sheetToCatalog(t);if(!L)throw 0;const js=JSON.stringify(L);if(js!==shownSrc){shownSrc=js;W(SHEET_KEY,L);useSheet(L)}}).catch(()=>go(i+1))};go(0)}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const I=(d,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const P={cart:'<circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 7H6"/>',home:'<path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',pin:'<path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',tel:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>',bin:'<path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/>',chat:'<path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.3A8.4 8.4 0 1 1 21 11.5z"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>',down:'<path d="M6 9l6 6 6-6"/>',menu:'<path d="M4 8h16M4 16h10"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',gear:'<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>'};
+$('#callIc').innerHTML=I(P.tel);$('#sbtn').innerHTML=I(P.search,20); // Search button: sirf icon (naam aria-label mein hai taake screen reader parh sakay)
+if(callN.length==1)$('#callIc').href='tel:+'+callN[0].n;
+$('#callIc').addEventListener('click',e=>{if(callN.length!=1){e.preventDefault();ask('call')}});
+$('#n-home').innerHTML=I(P.home,22)+'Home';$('#n-cats').innerHTML=I(P.grid,22)+'Categories';
+$('#n-cart').innerHTML=I(P.cart,22)+'Cart<span class="bg" id="bg" hidden>0</span>';$('#n-info').innerHTML=I(P.pin,22)+'Shop Info';$('#n-settings').innerHTML=I(P.gear,22)+'Settings';
+$('#mb').innerHTML=I(P.menu,20)+'<span class="bg" id="mbg" hidden>0</span>';$('#dr .x').innerHTML=I(P.x,16);
+
+/* ===== built-in laptop illustrations ===== */
+const LP='<rect x="20" y="22" width="60" height="40" rx="3" fill="#1A202C"/><rect x="25" y="27" width="50" height="30" rx="1" fill="var(--ac)" opacity=".85"/><path d="M10 66h80l-6 10H16z" fill="#4A5568"/><rect x="42" y="66" width="16" height="3" rx="1.5" fill="#2D3748"/>';
+const ART={laptop:LP,
+thinkpad:LP+'<circle cx="50" cy="72.5" r="1.8" fill="#E53E3E"/>',
+macbook:'<rect x="20" y="22" width="60" height="40" rx="3" fill="#CBD5E0"/><rect x="24" y="26" width="52" height="32" rx="1" fill="#111827"/><rect x="26" y="28" width="48" height="28" rx="1" fill="var(--ac)" opacity=".85"/><path d="M8 66h84l-4 8H12z" fill="#E2E8F0"/><rect x="42" y="66" width="16" height="3" rx="1.5" fill="#A0AEC0"/>',
+charger:'<rect x="14" y="32" width="34" height="24" rx="4" fill="#2D3748"/><circle cx="22" cy="44" r="3" fill="var(--ac)"/><path d="M48 44h22q10 0 10 10v8" fill="none" stroke="#A0AEC0" stroke-width="3.5" stroke-linecap="round"/><rect x="73" y="62" width="14" height="14" rx="2" fill="#CBD5E0"/><rect x="76" y="76" width="3" height="6" fill="#A0AEC0"/><rect x="81" y="76" width="3" height="6" fill="#A0AEC0"/>',
+ram:'<rect x="6" y="36" width="88" height="26" rx="2" fill="#2B6CB0"/><rect x="14" y="41" width="13" height="15" fill="#1A202C"/><rect x="32" y="41" width="13" height="15" fill="#1A202C"/><rect x="50" y="41" width="13" height="15" fill="#1A202C"/><rect x="68" y="41" width="13" height="15" fill="#1A202C"/><rect x="6" y="62" width="88" height="5" fill="#ECC94B"/>',
+ssd:'<rect x="18" y="18" width="64" height="64" rx="7" fill="#718096"/><rect x="26" y="28" width="48" height="28" rx="3" fill="#2D3748"/><rect x="30" y="64" width="40" height="5" rx="2" fill="#CBD5E0"/><circle cx="68" cy="42" r="5" fill="var(--ac)"/>',
+repair:LP+'<circle cx="76" cy="68" r="13" fill="#ECC94B"/><circle cx="76" cy="68" r="5" fill="#1A202C"/><g fill="#ECC94B"><rect x="74" y="51" width="4" height="6"/><rect x="74" y="79" width="4" height="6"/><rect x="59" y="66" width="6" height="4"/><rect x="87" y="66" width="6" height="4"/></g>',
+lot:`<g transform="translate(-3.5 30) scale(.55)">${LP}</g><g transform="translate(48.5 30) scale(.55)">${LP}</g><g transform="translate(22.5 12) scale(.55)">${LP}</g><rect x="30" y="86" width="40" height="4" rx="2" fill="var(--ac)"/>`};
+const art=t=>`<svg viewBox="0 0 100 100" aria-hidden="true">${ART[t]||ART.laptop}</svg>`;
+const vis=(p,lz)=>`<div class="vis">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.n)}" loading="${lz?'lazy':'eager'}" decoding="async" data-t="${p.a}" onerror="this.outerHTML=art(this.dataset.t)">`:art(p.a)}</div>`;
+const waTo=(n,t)=>window.open('https://wa.me/'+n+'?text='+encodeURIComponent(t),'_blank','noopener');
+const dial=n=>{location.href='tel:+'+n};
+let npk=null,npv=null; // picker: kaunsa action (call / wa) aur picker khulnay se pehlay kaunsi sheet khuli thi
+// 1 number = seedha action | 2+ numbers = picker sheet | 0 valid number = toast
+function ask(k,t){const L=k=='call'?callN:waN;if(!L.length){toast('Number not set in Master Control Panel');return}
+  if(L.length==1){k=='call'?dial(L[0].n):waTo(L[0].n,t);return}
+  npk={k,t};npv=cur=='num'?npv:cur;cur='num';draw()}
+function npick(i){const a=npk,x=a&&(a.k=='call'?callN:waN)[i];if(!x)return;cur=npv;npk=null;draw();a.k=='call'?dial(x.n):waTo(x.n,a.t)}
+const wa=t=>ask('wa',t); // order1 / sendCart / Shop Info WhatsApp sab isi se guzartay hain, message ka format wohi rehta hai
+const callHref=()=>callN.length==1?'tel:+'+callN[0].n:'#';
+const callGo=()=>{if(callN.length==1)return true;ask('call');return false};
+function vN(){const k=npk?npk.k:'wa',L=k=='call'?callN:waN;return `<h3>${k=='call'?'Call which number?':'WhatsApp which number?'}</h3><p class="sub" style="margin:4px 0 14px">${k=='call'?'Tap a number to call':'Tap a number to send your message'}</p><div class="npk">${L.map((x,i)=>`<button class="np${k=='call'?'':' wa'}" onclick="npick(${i})"><span class="npi">${I(k=='call'?P.tel:P.chat,18)}</span><span class="npt"><b>${esc(x.lb)}</b><small>${esc(showN(x.n))}</small></span><span class="npc">›</span></button>`).join('')}</div>`}
+const toast=m=>{const t=$('#ts');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1700)};
+
+/* ===== state ===== */
+let saveDetails=ls('st_save_details',true)!==false,submittedAttempt=false;
+let cart=ls('st_cart',{}),cust={n:'',c:''},cat='all',q='',cur=null,cp=null,mq=1,last='home';
+{const c=saveDetails?ls('st_cust',null):null;if(c&&typeof c=='object')cust={n:String(c.n||''),c:String(c.c||'')};
+ if(!saveDetails){try{localStorage.removeItem('st_cust')}catch(e){}}} // toggle OFF = purana saved data bhi hata do
+const save=()=>W('st_cart',cart);
+const rows=()=>Object.keys(cart).filter(i=>cart[i]>0&&prod(i)).map(i=>[prod(i),cart[i]]);
+const count=()=>rows().reduce((a,r)=>a+r[1],0),total=()=>rows().reduce((a,r)=>a+r[0].p*r[1],0);
+
+/* ===== theme ===== */
+// Naam chhotay rakhein (dropdown mein poora dikhte hain). 3rd value ab use nahi hoti, rehne dein
+const TH=[['coral','Coral Orange','#F85606'],['blue','Royal Sapphire','#0B1224'],['emerald','Emerald Royale','#0A1510'],['dark','Midnight Dark','#0B1120'],['rose','Pink Luxury','#E8B4A6']];
+// Theme dropdown: naam dikhte hain. Button dabane par isi page ka menu khulta hai (system pop-up nahi)
+function theme(t,sv){const h=document.documentElement;h.classList.add('nt');h.dataset.theme=t;if(sv)W(TK,t);
+  const nm=(TH.find(x=>x[0]==t)||TH[0])[1];
+  $('#th').innerHTML=`<button class="tb" aria-haspopup="listbox" aria-expanded="false" aria-label="Theme" onclick="tmenu()">${nm}${I(P.down,14)}</button><div class="tm" role="listbox" hidden>${TH.map(x=>`<button role="option" aria-selected="${x[0]==t}" class="${x[0]==t?'on':''}" onclick="theme('${x[0]}',1)">${x[1]}${x[0]==t?'<span>✓</span>':''}</button>`).join('')}</div>`;
+  void h.offsetWidth;requestAnimationFrame(()=>requestAnimationFrame(()=>h.classList.remove('nt')))} // reflow: naye rang ek saath lagain, phir transitions wapas
+// Menu kholna/band karna: bahar click, Escape ya naya theme chunnay par band ho jata hai
+function tmenu(open){const m=$('#th .tm'),b=$('#th .tb');if(!m)return;const o=open===undefined?m.hidden:open;m.hidden=!o;b.setAttribute('aria-expanded',o)}
+document.addEventListener('click',e=>{if(!e.target.closest('#th'))tmenu(false)});
+document.addEventListener('keydown',e=>{if(e.key=='Escape')tmenu(false)});
+
+/* ===== flash deals + countdown ===== */
+function rFlash(){$('#fl').innerHTML=products.filter(p=>p.deal).map(p=>{const d=p.deal,pc=Math.round(d.sd/(d.sd+d.av)*100);return `<div class="fc" onclick="openP('${p.id}')"><div class="rb">${d.rb}</div>${vis(p)}<div class="nm">${p.n}</div><div><span class="pr">${fmt(p.p)}</span>${p.o?`<span class="old">${fmt(p.o)}</span>`:''}</div><div class="bar"><i style="width:${pc}%"></i></div><div class="sm">${d.av}+ Available • ${d.sd} Sold</div></div>`}).join('')}
+const DUR=16099;let end=ls('st_end',0);
+function tick(){if(end<Date.now()){end=Date.now()+DUR*1000;W('st_end',end)}const s=Math.max(0,Math.floor((end-Date.now())/1000)),z=n=>String(n).padStart(2,'0');$('#cd').innerHTML=`<span>${z(s/3600|0)}h</span>:<span>${z(s/60%60|0)}m</span>:<span>${z(s%60)}s</span>`}
+
+/* ===== categories + catalog ===== */
+/*function rCats(){$('#cats').innerHTML=CATS.map(([k,l,a])=>`<button class="ct${cat==k?' on':''}" onclick="setCat('${k}')"><span class="vis">${art(a)}</span><span class="l">${l}</span></button>`).join('')}*/
+
+function rCats(){$('#cats').innerHTML=CATS.map(([k,l,a,im])=>`<button class="ct${cat==k?' on':''}" onclick="setCat('${k}')"><span class="vis">${im?`<img src="${esc(im)}" alt="${esc(l)}" loading="eager" decoding="async" data-t="${a}" onerror="this.outerHTML=art(this.dataset.t)">`:art(a)}</span><span class="l">${l}</span></button>`).join('')}
+  
+function setCat(k){cat=cat==k?'all':k;rCats();rCat();go('cat')}
+function clr(){cat='all';q='';$('#q').value='';rCats();rCat()}
+function rCat(){
+  const t=q.trim().toLowerCase(),nm=k=>(CATS.find(c=>c[0]==k)||[0,''])[1];
+  const L=products.filter(p=>(cat=='all'||p.c.includes(cat))&&(!t||(p.n+' '+p.s+' '+p.t+' '+p.c.map(nm).join(' ')).toLowerCase().includes(t)));
+  const lab=[cat!='all'?nm(cat):'',t?'“'+esc(q.trim())+'”':''].filter(Boolean).join(' + ');
+  const chip=$('#chip');chip.hidden=!lab;chip.innerHTML=lab+' ✕';chip.onclick=clr;chip.style.cursor='pointer';
+  $('#cnt').textContent=L.length+' item'+(L.length==1?'':'s');
+  $('#grid').innerHTML=L.length?L.map((p,i)=>`<div class="card" onclick="openP('${p.id}')">${vis(p,i>=14)}<span class="tag">${p.t}</span><div class="nm">${p.n}</div><div class="sp">${p.s}</div><div><span class="pr">${fmt(p.p)}</span>${p.o?`<span class="old">${fmt(p.o)}</span>`:''}</div><div class="row"><button class="ic" aria-label="Add to cart" onclick="event.stopPropagation();add('${p.id}',1)">${I(P.cart,18)}</button><button class="bt" onclick="event.stopPropagation();order1('${p.id}',1)">Order Now</button></div></div>`).join(''):`<div class="empty">No match found.<br>Ask us on WhatsApp — we may have it in stock.<button class="bt wa big" style="max-width:260px;margin:12px auto 0" onclick="wa('Assalam o Alaikum ${BRAND.shopName}! Do you have: ${esc(q.trim()||'this item')}?')">Ask on WhatsApp</button></div>`}
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'})}
+
+/* ===== cart actions ===== */
+function upd(){const n=count(),t=n>99?'99+':n;['#bg','#mbg'].forEach(k=>{const b=$(k);b.hidden=!n;b.textContent=t})}
+function add(id,n){cart[id]=(cart[id]||0)+n;save();upd();toast('Added to cart ✓')}
+function chg(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];save();upd();draw()}
+function del(id){delete cart[id];save();upd();draw()}
+/* WhatsApp order message: ek hi clean format (single order + poori cart dono ke liye). Line breaks '\n' hain, wa() unhein encodeURIComponent se %0A bana deta hai */
+function orderMsg(list){
+  const sn=String(BRAND.shopName||'').trim().toUpperCase()||'LAHORE LAPTOP',d=new Date(),z=n=>String(n).padStart(2,'0'),ln='----------------------------';
+  let tot=0;
+  const items=list.map(([p,n],k)=>{const s=p.p*n;tot+=s;return `${k+1}. ${p.n}\nQuantity: ${n} | Rate: ${fmt(p.p)}\nSubtotal: ${fmt(s)}`}).join('\n\n');
+  return [`*${sn} — NEW ORDER*`,`Date: ${z(d.getDate())}/${z(d.getMonth()+1)}/${d.getFullYear()}`,ln,'*ITEMS:*',items,ln,`*GRAND TOTAL: ${fmt(tot)}*`,'','*Customer Details:*',`Name: ${String(cust.n||'').trim()||'Not provided'}`,`City: ${String(cust.c||'').trim()||'Not provided'}`,ln,'Please confirm stock availability and delivery charges. Shukriya!'].join('\n')
+}
+/* ===== Name + City: koi bhi WhatsApp order in dono ke baghair nahi jata =====
+   Error sirf "order" dabane par dikhta hai (submittedAttempt). Sheet kholne par kabhi red nahi hota. */
+const CERR='Please enter your Name and City before placing the order.';
+const cTrim=()=>({n:String(cust.n||'').trim(),c:String(cust.c||'').trim()});
+const custHas=()=>{const t=cTrim();return !!(t.n&&t.c)};
+const custBox=()=>{const t=cTrim(),bad=submittedAttempt&&!(t.n&&t.c);
+  return `<input class="inp${bad&&!t.n?' bad':''}" id="cn" placeholder="Your name" autocomplete="name" value="${esc(cust.n||'')}" oninput="custIn('n',this.value)"><input class="inp${bad&&!t.c?' bad':''}" id="cc" placeholder="City" autocomplete="address-level2" value="${esc(cust.c||'')}" oninput="custIn('c',this.value)"><div class="err" id="cerr" role="alert"${bad?'':' hidden'}>${bad?CERR:''}</div>`};
+// typing: sirf memory update + error saaf. localStorage mein tab hi jata hai jab Settings mein "Save Customer Details" ON ho
+function custIn(k,v){cust[k]=v;if(saveDetails)W('st_cust',cust);custClr()}
+function custClr(){submittedAttempt=false;const e=$('#cerr');if(e){e.hidden=true;e.textContent=''}document.querySelectorAll('#sh .inp.bad').forEach(x=>x.classList.remove('bad'))}
+// "WhatsApp Order" / "Send Order" dabane par: flag on, trim, khali ho to rok kar error + red highlight + pehlay khali field par focus
+function custGate(){submittedAttempt=true;const t=cTrim();cust.n=t.n;cust.c=t.c; // trim sirf memory mein (storage ko yahan nahi chheda jata)
+  if(t.n&&t.c){custClr();return true}
+  const e=$('#cerr'),fn=$('#cn'),fc=$('#cc');
+  if(e){e.textContent=CERR;e.hidden=false}
+  if(fn)fn.classList.toggle('bad',!t.n);if(fc)fc.classList.toggle('bad',!t.c);
+  const f=!t.n?fn:fc;if(f)f.focus();if(e&&e.scrollIntoView)e.scrollIntoView({block:'nearest',behavior:'smooth'});
+  return false}
+// Card ke "Order Now" se: details maujood hon to seedha order; warna product sheet bina error ke khulti hai taake pehlay type kar sakein
+function order1(id,n){if(cur!='p'){if(custHas()){cTrimApply();wa(orderMsg([[prod(id),n]]))}else{openP(id)}return}
+  if(!custGate())return;wa(orderMsg([[prod(id),n]]))}
+function cTrimApply(){const t=cTrim();cust.n=t.n;cust.c=t.c}
+function sendCart(){if(!custGate())return;wa(orderMsg(rows()))}
+function copyP(){const ok=()=>toast('Plus Code copied ✓');try{navigator.clipboard.writeText(SHOP.plus).then(ok,()=>toast(SHOP.plus))}catch(e){toast(SHOP.plus)}}
+
+
+/* ===== sheets: product / cart / shop info / settings ===== */
+function vS(){return `<h3>Settings</h3><p class="sub" style="margin:4px 0 14px">Choose what this site remembers on this device.</p><div class="rule" style="margin-top:0"><div class="tgr"><div><b>Save Customer Details</b><br><span class="sm" style="font-size:12px">Remember your Name and City for next time. When off, nothing is stored and any saved details are removed.</span></div><button type="button" class="sw${saveDetails?' on':''}" role="switch" aria-checked="${saveDetails}" aria-label="Save Customer Details" onclick="setSave(!saveDetails)"><i></i></button></div></div>`}
+function setSave(v){saveDetails=!!v;W('st_save_details',saveDetails);if(!saveDetails){try{localStorage.removeItem('st_cust')}catch(e){}} // OFF: storage se saved details hata do (memory mein sirf is session tak rehti hain)
+  draw();toast(saveDetails?'Details will be saved on this device':'Saved details removed')}
+function vP(){const p=prod(cp);return `<div style="max-width:480px;margin:0 auto">${vis(p)}<span class="tag" style="margin-top:12px">${esc(p.t)}</span><h3 style="margin-top:6px">${esc(p.n)}</h3><div class="pr" style="font-size:20px;margin:4px 0 10px">${fmt(p.p)} ${p.o?`<span class="old" style="font-size:13px">${fmt(p.o)}</span>`:''}</div><ul class="spec">${String(p.s||'').split(' • ').filter(Boolean).map(s=>`<li>${esc(s)}</li>`).join('')}</ul><div class="rule"><b>Bundle rule:</b> ${esc(p.r||'')}<br><b>Warranty:</b> ${esc(WARR)}</div><div class="qr"><span style="font-size:13px;color:var(--mu)">Total</span><b style="font-size:18px;color:var(--ac)">${fmt(p.p*mq)}</b></div><div class="qr"><span style="font-size:13px;color:var(--mu)">Quantity</span><div class="q"><button onclick="mq=Math.max(1,mq-1);draw()">−</button><span>${mq}</span><button onclick="mq++;draw()">+</button></div></div>${custBox()}<div class="row" style="padding-top:12px"><button class="bt out big" style="margin:0" onclick="add('${p.id}',mq);shut()">Add to Cart</button><button class="bt wa big" style="margin:0" onclick="order1('${p.id}',mq)">WhatsApp Order</button></div></div>`}
+
+function vC(){const R=rows();if(!R.length)return `<h3>Your Cart</h3><div class="empty" style="padding:36px 0">Your cart is empty.<button class="bt big" style="max-width:220px;margin:14px auto 0" onclick="shut();go('cat')">Start shopping</button></div>`;
+  return `<h3>Your Cart (${count()})</h3>`+R.map(([p,n])=>`<div class="ci">${vis(p)}<div class="in"><div class="nm" style="margin:0;min-height:0">${p.n}</div><span class="pr" style="font-size:13px">${fmt(p.p)}</span><div class="q"><button aria-label="Decrease" onclick="chg('${p.id}',-1)">−</button><b>${n}</b><button aria-label="Increase" onclick="chg('${p.id}',1)">+</button><button aria-label="Remove" class="lnk" onclick="del('${p.id}')">${I(P.bin,16)}</button></div></div><b class="pr" style="font-size:13px">${fmt(p.p*n)}</b></div>`).join('')+`<div class="tot"><span>Subtotal</span><span class="pr" style="font-size:18px">${fmt(total())}</span></div>${custBox()}<button class="bt wa big" onclick="sendCart()">${I(P.chat,18)} Send Order on WhatsApp</button><button class="lnk" style="margin-top:8px" onclick="cart={};save();upd();draw()">Clear cart</button>`}
+
+// FIX: config mein field ka naam locationAddress hai (address nahi), isi wajah se Shop Info mein "undefined" aa raha tha
+function vI(){const em=(CONTACT.email||'').trim(),gal=(typeof SHOP_IMAGES!=='undefined'?SHOP_IMAGES:[]).filter(x=>x&&(x.src||x.imagePath));return `<h3 style="font-size:20px">${esc(BRAND.shopName)}</h3><p class="sub" style="margin:4px 0 14px">${esc(BRAND.tagline)}</p>${BRAND.about?`<div class="rule" style="margin-top:0"><b>About</b><br>${esc(BRAND.about)}</div>`:''}<div class="rule"><b>Address</b><br>${esc(LOCATION.locationAddress)}</div>${LOCATION.shopTimings?`<div class="rule"><b>Shop Timings</b><br>${esc(LOCATION.shopTimings)}</div>`:''}${LOCATION.plusCode?`<div class="rule"><b>Google Plus Code</b><br>${esc(LOCATION.plusCode)} <a class="lnk" href="#" onclick="copyP();return false">Copy</a></div>`:''}${em?`<div class="rule"><b>Email</b><br>${esc(em)}</div>`:''}${gal.length?`<div class="rule"><b>Shop & Gallery</b><div class="row" style="margin-top:8px;flex-wrap:wrap">${gal.map(x=>`<img src="${esc(imgSrc(x.src||x.imagePath))}" alt="${esc(x.caption||BRAND.shopName)}" loading="lazy" style="width:92px;height:70px;object-fit:cover;border-radius:8px">`).join('')}</div></div>`:''}<div class="row"><a class="bt big" style="margin:0" href="${callHref()}" onclick="return callGo()">${I(P.tel,16)} Call</a><button class="bt wa big" style="margin:0" onclick="wa('Assalam o Alaikum ${BRAND.shopName}! I need some information.')">WhatsApp</button></div><a class="bt out big" target="_blank" rel="noopener" href="${esc(MAP)}">Open in Google Maps</a>`}
+  
+  
+  /*return `<h3 style="font-size:20px">${BRAND.shopName}</h3><p class="vb" style="font-size:12px">${BRAND.tagline}</p>${gal?`<div class="sg">${gal}</div>`:''}<div class="rule"><b>Address</b><br>${SHOP.addr}</div><div class="rule"><b>Google Plus Code</b><br>${SHOP.plus} <button class="lnk" onclick="copyP()">Copy</button></div>${em?`<div class="rule"><b>Email</b><br><a href="mailto:${esc(em)}">${esc(em)}</a></div>`:''}<div class="row"><a class="bt big" style="margin:0" href="tel:${SHOP.phone}">${I(P.tel,16)} Call ${CONTACT.phoneNumber}</a><button class="bt wa big" style="margin:0" onclick="wa('Assalam o Alaikum ${BRAND.shopName}! I need some information.')">WhatsApp</button></div><a class="bt out big" target="_blank" rel="noopener" href="${esc(MAP)}">Open in Google Maps</a>`}*/
+function draw(){const o=$('#ov'),s=$('#sh');setNav();if(!cur){o.classList.remove('open');document.body.style.overflow='';return}
+  o.classList.add('open');document.body.style.overflow='hidden';s.innerHTML='<button class="x" aria-label="Close" onclick="shut()">✕</button>'+(cur=='p'?vP():cur=='cart'?vC():cur=='num'?vN():cur=='settings'?vS():vI())}
+function openP(id){cp=id;mq=1;cur='p';submittedAttempt=false;draw()}
+function shut(){submittedAttempt=false;cur=cur=='num'?npv:null;npk=null;draw()}
+function setNav(){const c=cur=='num'?npv:cur,a=c=='cart'||c=='info'||c=='settings'?c:last;['home','cats','cart','info','settings'].forEach(k=>$('#n-'+k).classList.toggle('on',k==a))}
+function tab(k){dclose();if(k=='cart'||k=='info'||k=='settings'){cur=k;submittedAttempt=false;draw();return}cur=null;last=k;draw();if(k=='home')window.scrollTo({top:0,behavior:'smooth'});else go('catsec')}
+/* ===== side panel (drawer): hamburger se khulta hai; backdrop / ✕ / Escape se band ===== */
+const drawerOpen=()=>$('#dov').classList.contains('open');
+function dopen(){tmenu(false);$('#dov').classList.add('open');document.body.style.overflow='hidden';$('#mb').setAttribute('aria-expanded','true');setTimeout(()=>{const b=$('#dr .x');if(b&&drawerOpen())b.focus()},60)}
+function dclose(){if(!drawerOpen())return;$('#dov').classList.remove('open');$('#mb').setAttribute('aria-expanded','false');document.body.style.overflow=cur?'hidden':''}
+document.addEventListener('keydown',e=>{if(e.key!='Escape')return;if(drawerOpen()){dclose();return}if(cur)shut()});
+
+/* ===== search ===== */
+const doSearch=()=>{q=$('#q').value;rCat();go('cat')};
+$('#q').addEventListener('input',e=>{q=e.target.value;rCat()});
+$('#q').addEventListener('keydown',e=>{if(e.key=='Enter')doSearch()});
+$('#sbtn').addEventListener('click',doSearch);
+
+/* ===== init ===== */
+const R=document.documentElement;
+document.title=BRAND.pageTitle;$('#bn').textContent=BRAND.shopName;$('#vt').textContent=BRAND.verifiedText;$('#tg').textContent=BRAND.tagline;$('#ft').textContent=BRAND.footerText;$('#dft').textContent=BRAND.shopName+(LOCATION.shopTimings?' • '+LOCATION.shopTimings:'');
+$('#lg').textContent=BRAND.logoText;if(BRAND.logoImagePath)$('#lg').innerHTML=`<img src="${esc(imgSrc(BRAND.logoImagePath))}" alt="" onerror="this.parentNode.textContent=BRAND.logoText">`;
+[LOOK.fontFamily,LOOK.headingFont].forEach(n=>{if(n&&!/^(Inter|Plus Jakarta Sans)$/i.test(n.trim())){const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+n.trim().replace(/ /g,'+')+'&display=swap';document.head.appendChild(l)}});
+R.style.setProperty('--fb',`'${LOOK.fontFamily}',system-ui,sans-serif`);R.style.setProperty('--fh',`'${LOOK.headingFont||LOOK.fontFamily}',system-ui,sans-serif`);
+if(LOOK.accentColor){R.style.setProperty('--ac',LOOK.accentColor);R.style.setProperty('--ac2',LOOK.accentColor2||LOOK.accentColor)}
+if(!LOOK.allowThemeSwitcher)$('#th').style.display='none';
+const t0=LOOK.allowThemeSwitcher?(ls(TK,null)||LOOK.themeName):LOOK.themeName;theme(TH.some(x=>x[0]==t0)?t0:'coral');rFlash();rCats();rCat();upd();tick();setInterval(tick,1000);loadSheet();
+</script>
+</body>
+</html>
